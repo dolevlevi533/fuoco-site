@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1a12">
+<meta name="color-scheme" content="dark">
+<title>FUOCO | עמדת פיצה מהטאבון, אצלכם</title>
+<link rel="icon" href="img/mark-dark.jpg">
+<meta name="description" content="FUOCO מגיעה אליכם עם האש: עמדת טאבון באירוע, פוקאצ'ה חמה, סלטים מהשוק ופיצות שיוצאות מהאש לאורך האירוח.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Assistant:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --surface:#2b1a12;--deep:#1f130d;--raised:#3e2a1f;--ink:#f8e8d1;--muted:#d9bf9f;
+  --accent:#e99637;--on-accent:#2b1a12;--ember:var(--accent);--terracotta:#a55228;
+  --stone:#ecb980;--hairline:#5a3f2e;--focus:#efaf34;
+  --serif:"Bellefair",serif;--sans:"Assistant",system-ui,sans-serif;
+  --wrap:1240px;--ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#2b1a12;color-scheme:dark;min-height:100%}
+body{margin:0;background:var(--surface);color:var(--ink);font:400 18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,ul{margin:0}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+
+/* type */
+.over{display:inline-flex;align-items:center;gap:12px;font:500 15px/1.2 var(--sans);letter-spacing:0;color:var(--stone)}
+.over.lat{letter-spacing:.2em;font-size:13px}
+.over::before,.over.both::after{content:"";width:32px;height:1px;background:currentColor;opacity:.6}
+.d-xl{font:400 clamp(56px,10vw,136px)/1.12 var(--serif)}
+.d-l{font:400 clamp(44px,6.4vw,88px)/1.16 var(--serif)}
+.d-m{font:400 clamp(34px,4.4vw,56px)/1.2 var(--serif)}
+.d-s{font:400 clamp(26px,2.6vw,34px)/1.25 var(--serif)}
+.d-xs{font:400 24px/1.3 var(--serif)}
+.lead{font:300 clamp(19px,1.6vw,22px)/1.7 var(--sans);color:var(--muted)}
+.muted{color:var(--muted)}
+.small{font:400 15px/1.6 var(--sans);color:var(--muted)}
+.center{text-align:center}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 32px;border-radius:8px;font:500 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{background:#f3a750}
+.btn-ghost{background:rgba(31,19,13,.45);color:var(--ink);border-color:rgba(248,232,209,.35)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn .arr{display:inline-block;transition:transform .16s var(--ease)}
+.btn:hover .arr{transform:translateX(-4px)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(12px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.06s}.js .rv.d2{transition-delay:.12s}.js .rv.d3{transition-delay:.18s}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .35s var(--ease),border-color .35s var(--ease);border-bottom:1px solid transparent}
+.top.solid{background:rgba(31,19,13,.92);backdrop-filter:blur(10px);border-bottom-color:rgba(90,63,46,.6)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+.top .brand img{height:42px;width:auto}
+.top nav{display:flex;gap:32px}
+.top nav a{font:500 15px/1 var(--sans);color:var(--muted);text-decoration:none;transition:color .16s var(--ease)}
+.top nav a:hover{color:var(--ink)}
+.top .cta{justify-self:end}
+.top .cta .btn{min-height:40px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--surface)}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s var(--ease)}
+.slide.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(43,26,18,0) 0%,rgba(43,26,18,0) 46%,rgba(43,26,18,.18) 56%,rgba(43,26,18,.42) 66%,rgba(43,26,18,.68) 76%,rgba(43,26,18,.88) 86%,rgba(43,26,18,.97) 93%,#2b1a12 100%),
+  radial-gradient(ellipse 90% 80% at center 45%,rgba(43,26,18,.32) 0%,rgba(43,26,18,.66) 65%,rgba(43,26,18,.9) 100%),
+  linear-gradient(180deg,rgba(31,19,13,.55) 0%,rgba(31,19,13,0) 28%)}
+.hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:24px;padding:0 24px;max-width:1000px}
+.hero-logo{width:clamp(150px,16vw,220px);margin-bottom:8px}
+.hero .lead{color:var(--ink);opacity:.9;max-width:560px}
+.hero .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
+.hero-foot{position:absolute;z-index:2;inset:auto 0 40px 0;display:flex;flex-direction:column;align-items:center;gap:20px}
+.facts{display:flex;align-items:center;gap:16px;font:500 15px/1 var(--sans);color:var(--muted)}
+.facts b{width:4px;height:4px;border-radius:50%;background:var(--ember)}
+
+section{position:relative}
+.pad{padding:128px 0}
+
+/* manifesto */
+.manifesto{text-align:center;padding:128px 0}
+.manifesto .d-m{max-width:980px;margin:36px auto 0}
+.manifesto em{font-style:normal;color:var(--accent)}
+.orn{display:block;margin:52px auto 0;width:72px;height:auto;opacity:.9}
+.orn.orn-top{margin:0 auto}
+
+/* spreads */
+.sec-head{display:flex;flex-direction:column;gap:24px;margin-bottom:88px}
+.sec-head.center{align-items:center;text-align:center}
+.spread{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:center}
+.spread + .spread{margin-top:128px}
+.spread.flip{grid-template-columns:5fr 7fr}
+.spread.flip .sp-img{order:2}
+.sp-img{position:relative;margin:0}
+.sp-img .ph{border-radius:4px;overflow:hidden;aspect-ratio:5/4}
+.spread.flip .sp-img .ph{aspect-ratio:4/5}
+.sp-img img{width:100%;height:100%;object-fit:cover}
+.sp-txt{display:flex;flex-direction:column;gap:20px;position:relative}
+.num{font:500 15px/1.2 var(--sans);color:var(--stone);font-variant-numeric:tabular-nums}
+.sp-txt .rule{width:56px;height:1px;background:var(--terracotta)}
+
+/* interlude */
+.interlude{height:88vh;min-height:520px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.interlude .bg{position:absolute;inset:0;background:url(img/spread.jpg) center/cover}
+.interlude::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2b1a12 0%,rgba(43,26,18,.97) 6%,rgba(43,26,18,.88) 12%,rgba(43,26,18,.7) 19%,rgba(43,26,18,.52) 27%,rgba(43,26,18,.52) 73%,rgba(43,26,18,.7) 81%,rgba(43,26,18,.88) 88%,rgba(43,26,18,.97) 94%,#2b1a12 100%),radial-gradient(ellipse 100% 90% at center,rgba(43,26,18,0) 55%,rgba(43,26,18,.55) 100%)}
+.interlude .q{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:24px;padding:0 24px}
+
+/* packages */
+.pkgs{display:grid;grid-template-columns:1fr 1px 1fr;gap:0 72px;align-items:start}
+.pkgs .vr{background:var(--hairline);align-self:stretch}
+.pkg{display:flex;flex-direction:column;gap:20px}
+.pkg .k{font:400 26px/1 var(--serif);color:var(--stone)}
+.pkg ul{list-style:none;padding:0;margin-top:8px;border-top:1px solid var(--hairline)}
+.pkg li{padding:16px 0;border-bottom:1px solid var(--hairline);font:400 17px/1.4 var(--sans);color:var(--ink);display:flex;align-items:center;gap:14px}
+.pkg li.plain::before,.pkg li:not(:has(details))::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--terracotta);flex-shrink:0}
+.pkg-note{margin:64px auto 0;max-width:760px;text-align:center}
+.acc-list li{display:block;padding:0}
+.acc-list li.plain{padding:16px 0;display:flex}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 0;font:400 17px/1.4 var(--sans);color:var(--ink);transition:color .2s}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--terracotta);flex-shrink:0}
+.acc summary span{flex:1}
+.acc summary:hover{color:var(--stone)}
+.acc summary i{position:relative;width:14px;height:14px;flex-shrink:0}
+.acc summary i::before,.acc summary i::after{content:"";position:absolute;top:6px;right:0;width:14px;height:1.5px;background:var(--stone);transition:transform .3s var(--ease)}
+.acc summary i::after{transform:rotate(90deg)}
+.acc[open] summary i::after{transform:rotate(0)}
+.acc[open] summary{color:var(--stone)}
+.acc-body{display:flex;flex-direction:column;gap:14px;padding:2px 19px 22px 0;animation:fade .4s var(--ease)}
+.acc-sub{font:400 14px/1.5 var(--sans);color:var(--muted);opacity:.85}
+.acc-d h4{margin:0;font:400 21px/1.25 var(--serif);color:var(--ink)}
+.acc-d p{margin:2px 0 0;font:300 15px/1.55 var(--sans);color:var(--muted)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:110px;gap:16px}
+.gal figure{margin:0;overflow:hidden;border-radius:4px;background:var(--raised)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.gal figure:hover img{transform:scale(1.04)}
+.g1{grid-column:1/8;grid-row:1/7}
+.g2{grid-column:8/13;grid-row:1/4}
+.g3{grid-column:8/13;grid-row:4/7}
+.g4{grid-column:1/5;grid-row:7/12}
+.g5{grid-column:5/9;grid-row:7/12}
+.g6{grid-column:9/13;grid-row:7/12}
+.g7{grid-column:1/7;grid-row:12/16}
+.g8{grid-column:7/13;grid-row:12/16}
+
+/* menu */
+.menu-card{position:relative;max-width:1080px;margin:0 auto;padding:96px 80px 88px;border:1px solid var(--hairline);border-radius:4px;background:linear-gradient(180deg,rgba(62,42,31,.55),rgba(62,42,31,.2))}
+.menu-card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(90,63,46,.5);border-radius:2px;pointer-events:none}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 88px;margin-top:80px}
+.menu-card .mark{display:block;width:56px;height:30px}
+.mcol{display:flex;flex-direction:column;gap:64px}
+.mgroup{display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.mgroup h3{font:400 34px/1.1 var(--serif);color:var(--stone);display:flex;align-items:center;gap:16px}
+.mgroup h3::before,.mgroup h3::after{content:"";width:28px;height:1px;background:var(--terracotta)}
+.mgroup .sub{font:400 15px/1.5 var(--sans);color:var(--muted);margin-top:-12px}
+.dish h4{margin:0;font:400 24px/1.25 var(--serif)}
+.dish p{font:300 15.5px/1.55 var(--sans);color:var(--muted);margin-top:4px;max-width:340px}
+.menu-note{margin-top:72px;text-align:center}
+
+/* included */
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.incl-one{grid-template-columns:1fr;max-width:760px;margin:0 auto;text-align:center}
+.incl-one ul{columns:2;column-gap:48px;text-align:right}
+.incl-one li{break-inside:avoid}
+@media (max-width:620px){.incl-one ul{columns:1}}
+.incl ul{list-style:none;padding:0;margin-top:24px;border-top:1px solid var(--hairline)}
+.incl li{padding:16px 0;border-bottom:1px solid var(--hairline);color:var(--muted);font-size:17px}
+
+/* book */
+.book{padding:168px 0 152px;overflow:hidden}
+.book .bg{position:absolute;inset:0;background:url(img/focaccia.jpg) center/cover;opacity:.28}
+.book::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2b1a12 0%,rgba(43,26,18,.97) 6%,rgba(43,26,18,.9) 13%,rgba(43,26,18,.8) 22%,rgba(43,26,18,.75) 32%,rgba(43,26,18,.75) 68%,rgba(43,26,18,.8) 78%,rgba(43,26,18,.9) 87%,rgba(43,26,18,.97) 94%,#2b1a12 100%)}
+.book .wrap{position:relative;z-index:1}
+.form-card{max-width:820px;margin:0 auto;background:rgba(31,19,13,.94);border:1px solid var(--hairline);border-radius:12px;padding:56px 64px}
+.progress{list-style:none;padding:0;margin:0 0 44px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.progress li{display:flex;flex-direction:column;gap:12px;font:500 15px/1 var(--sans);color:var(--muted);opacity:.6;transition:opacity .3s var(--ease)}
+.progress li span{font:400 22px/1 var(--serif);letter-spacing:0;color:var(--stone)}
+.progress li::after{content:"";height:2px;background:var(--hairline);border-radius:1px;transition:background .3s}
+.progress li.on{opacity:1;color:var(--ink)}
+.progress li.on::after{background:var(--ember)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.pane{display:none;flex-direction:column;gap:28px}
+.pane.on{display:flex;animation:fade .5s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.field{display:flex;flex-direction:column;gap:10px}
+.field > label,.field > .lbl,legend{font:500 15px/1.4 var(--sans);color:var(--ink);padding:0;margin-bottom:2px}
+.opt{font:400 13px/1 var(--sans);color:var(--muted);margin-right:8px;opacity:.8}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input[type=text],input[type=tel],input[type=number],input[type=date],input[type=time],select,textarea{
+  width:100%;min-height:52px;padding:14px 16px;background:rgba(43,26,18,.9);color:var(--ink);
+  border:1px solid var(--hairline);border-radius:8px;font:400 16px/1.3 var(--sans);-webkit-appearance:none;appearance:none;transition:border-color .16s var(--ease)}
+textarea{min-height:100px;resize:vertical}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:18px 23px,24px 23px;background-size:6px 6px;background-repeat:no-repeat;padding-left:42px}
+input::placeholder,textarea::placeholder{color:#9c8570}
+input:hover,select:hover,textarea:hover{border-color:#7a5a44}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--focus)}
+input[type=date]::-webkit-calendar-picker-indicator,input[type=time]::-webkit-calendar-picker-indicator{filter:invert(.85) sepia(.3)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--hairline);border-radius:22px;font:400 15px/1 var(--sans);color:var(--muted);background:rgba(43,26,18,.9);transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease)}
+.chip input:hover + span{border-color:var(--muted);color:var(--ink)}
+.chip input:checked + span{border-color:var(--ember);color:var(--ink);background:rgba(242,139,60,.14)}
+.chip input:focus-visible + span{outline:2px solid var(--focus);outline-offset:2px}
+.days .chip span{flex-direction:column;justify-content:center;gap:4px;min-width:76px;min-height:72px;padding:8px 12px;border-radius:8px}
+.days .chip b{font:400 22px/1 var(--serif);color:var(--ink)}
+.days .chip small{font:400 12px/1 var(--sans)}
+.check{display:flex;align-items:center;gap:10px;font:400 15px/1.4 var(--sans);color:var(--muted);cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--ember);margin:0}
+.err{display:none;font:500 13px/1.4 var(--sans);color:#f4a77a}
+.field.bad .err{display:block}
+.field.bad input,.field.bad select{border-color:#f4a77a}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px}
+.hint{padding:14px 16px;border:1px solid var(--hairline);border-radius:6px}
+.done{display:none;flex-direction:column;gap:18px}
+.done.on{display:flex;animation:fade .5s var(--ease)}
+.summary{background:rgba(43,26,18,.9);border-radius:8px;padding:16px 20px;white-space:pre-line;font:400 14px/1.75 var(--sans);color:var(--muted);max-height:260px;overflow:auto}
+.hidden{display:none!important}
+.hp{position:absolute!important;width:1px;height:1px;opacity:0;pointer-events:none;inset:auto auto 0 0}
+.wa-link{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait}
+
+/* footer */
+footer{padding:112px 0 128px;border-top:1px solid var(--hairline);text-align:center}
+footer .wrap{display:flex;flex-direction:column;align-items:center;gap:24px}
+footer .flogo{width:170px}
+footer .links{display:flex;justify-content:center;gap:12px}
+footer .links a{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--hairline);color:var(--ink);transition:border-color .2s,color .2s}
+footer .links a:hover{border-color:var(--accent);color:var(--accent)}
+footer .links svg{width:22px;height:22px;fill:currentColor}
+footer .copy{font:400 14px/1 var(--sans);color:var(--muted);opacity:.7}
+
+.mbar{display:none}
+
+/* warmth & detail */
+::selection{background:var(--terracotta);color:var(--ink)}
+.fc{display:flex;gap:12px;align-items:baseline;margin-top:16px;font:400 14px/1.55 var(--sans);color:var(--muted)}
+.fc::before{content:"";flex:0 0 24px;height:1px;background:var(--terracotta);transform:translateY(-4px)}
+.det{display:grid;grid-template-columns:5fr 7fr;gap:90px;align-items:start;position:relative}
+.det-side{position:sticky;top:120px;display:flex;flex-direction:column;gap:24px}
+.det-img{margin:16px 0 0}
+.det-img .ph{border-radius:4px;overflow:hidden;aspect-ratio:4/5}
+.det-img img{width:100%;height:100%;object-fit:cover}
+.ledger{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.ledger li{padding:32px 0;border-top:1px solid var(--hairline);display:flex;flex-direction:column;gap:8px}
+.ledger .mini{width:34px;height:18px;margin-bottom:6px}
+.ledger h3{font:400 26px/1.2 var(--serif)}
+.ledger p{font:300 16.5px/1.65 var(--sans);color:var(--muted)}
+.incl-one li{display:flex;gap:14px;align-items:baseline}
+.incl-one li::before{content:"";flex:0 0 10px;height:6px;border:solid var(--stone);border-width:0 0 1.5px 1.5px;transform:rotate(-45deg) translateY(-3px)}
+.assure{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;margin-top:8px}
+.assure li{display:flex;align-items:center;gap:10px;font:400 15px/1.4 var(--sans);color:var(--muted)}
+.assure li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--ember)}
+.top nav a{position:relative}
+.top nav a::after{content:"";position:absolute;inset:auto 0 -8px 0;height:1px;background:var(--stone);transform:scaleX(0);transition:transform .3s var(--ease)}
+.top nav a:hover::after{transform:scaleX(1)}
+@media (max-width:980px){.det{grid-template-columns:1fr;gap:48px}.det-side{position:static}.det-img .ph{aspect-ratio:16/10}}
+@media (max-width:620px){.ledger{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.glow{opacity:.75}}
+
+/* ---- upgrade: warm grade, passe-partout, flow, letter, faq ---- */
+.sp-img img,.gal img,.det-img img,.slide{filter:sepia(.12) saturate(.92) contrast(1.04)}
+.sp-img .ph,.det-img .ph{position:relative}
+.fc{max-width:460px}
+.fc::before{flex-basis:18px}
+.ledger li{transition:border-color .4s var(--ease)}
+.ledger li:hover{border-top-color:var(--stone)}
+.ledger li:hover h3{color:var(--stone)}
+.ledger h3{transition:color .3s}
+
+
+.letter{padding:150px 0 40px}
+.letter .paper{position:relative;max-width:760px;margin:0 auto;padding:72px 72px 64px;background:var(--raised);border-radius:4px;text-align:center}
+.letter .paper::before{content:"";position:absolute;inset:10px;border:1px solid rgba(236,185,128,.22);border-radius:2px;pointer-events:none}
+.letter .seal{width:76px;height:76px;border-radius:50%;margin:-112px auto 28px;border:1px solid var(--hairline)}
+.letter .hello{font:400 clamp(34px,3.6vw,46px)/1.15 var(--serif);color:var(--ink);margin-bottom:36px}
+.letter .body{display:flex;flex-direction:column;gap:24px;max-width:600px;margin:0 auto;font:300 clamp(17px,1.4vw,19px)/1.85 var(--sans);color:var(--muted);text-wrap:pretty}
+.letter .body .born{font:400 clamp(24px,2.2vw,28px)/1.3 var(--serif);color:var(--stone);margin:6px 0}
+.letter .body .invite{font:400 clamp(20px,1.8vw,23px)/1.55 var(--serif);color:var(--ink);margin-top:8px}
+.letter .body .invite a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--terracotta);padding-bottom:1px;transition:border-color .2s,color .2s}
+.letter .body .invite a:hover{color:var(--stone);border-color:var(--stone)}
+.letter .sign::before{content:"";width:40px;height:1px;background:var(--terracotta);margin-bottom:18px}
+.letter .sign{margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.letter .sign b{font:400 30px/1 var(--serif);color:var(--stone)}
+.letter .sign span{font:400 14px/1 var(--sans);color:var(--muted)}
+
+.faq{padding:112px 0 128px}
+.faq-list{max-width:860px;margin:0 auto;border-top:1px solid var(--hairline)}
+.faq-list details{border-bottom:1px solid var(--hairline)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:20px;padding:24px 0;font:400 clamp(22px,2vw,26px)/1.3 var(--serif);color:var(--ink);transition:color .2s}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary span{flex:1}
+.faq-list summary:hover,.faq-list details[open] summary{color:var(--stone)}
+.faq-list summary i{position:relative;width:16px;height:16px;flex-shrink:0}
+.faq-list summary i::before,.faq-list summary i::after{content:"";position:absolute;top:7px;right:0;width:16px;height:1.5px;background:var(--stone);transition:transform .3s var(--ease)}
+.faq-list summary i::after{transform:rotate(90deg)}
+.faq-list details[open] summary i::after{transform:rotate(0)}
+.faq-list .a{padding:0 0 28px;max-width:680px;font:300 17px/1.7 var(--sans);color:var(--muted);animation:fade .4s var(--ease)}
+@media (max-width:980px){.line{grid-template-columns:1fr 1fr;gap:56px 40px}.line::before{display:none}.flow{padding:100px 0}.letter .paper{padding:64px 32px 56px}}
+@media (max-width:620px){.line{grid-template-columns:1fr;gap:0}.line li{padding:0 40px 40px 0;border-inline-start:1px solid var(--hairline);margin-inline-start:7px}.line li::before{top:0;inset-inline-start:-8px}.line li.hot::after{top:-8px;inset-inline-start:-16px}.letter{padding-top:120px}}
+
+@media (max-width:980px){
+  .pad{padding:110px 0}
+  .top .wrap{grid-template-columns:1fr auto}
+  .top nav{display:none}
+  .spread,.spread.flip{grid-template-columns:1fr;gap:36px}
+  .spread.flip .sp-img{order:0}
+  .spread + .spread{margin-top:90px}
+  .sp-img .ph,.spread.flip .sp-img .ph{aspect-ratio:4/3}
+  .num{position:absolute;top:-24px;left:0;margin:0}
+  .pkgs{grid-template-columns:1fr;gap:64px}
+  .pkgs .vr{display:none}
+  .gal{grid-auto-rows:90px;gap:10px}
+  .menu-card{padding:72px 24px 64px}
+  .menu-cols{grid-template-columns:1fr;gap:64px;margin-top:56px}
+  .incl{grid-template-columns:1fr;gap:56px}
+  .form-card{padding:36px 20px}
+  .mbar{display:block;position:fixed;inset:auto 0 0 0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(31,19,13,.95);border-top:1px solid var(--hairline);transition:transform .3s var(--ease),opacity .2s,visibility 0s}
+  .mbar .btn{width:100%}
+  .mbar.away{transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .3s var(--ease),opacity .2s,visibility 0s .3s}
+}
+@media (max-width:620px){
+  .wrap{padding:0 20px}
+  .row2{grid-template-columns:1fr}
+  .facts{gap:12px;font-size:14px}
+  .gal{grid-auto-rows:80px}
+  .g1{grid-column:1/13;grid-row:1/5}
+  .g2{grid-column:1/7;grid-row:5/8}
+  .g3{grid-column:7/13;grid-row:5/8}
+  .g4{grid-column:1/13;grid-row:8/12}
+  .g5{grid-column:1/7;grid-row:12/15}
+  .g6{grid-column:7/13;grid-row:12/15}
+  .g7{grid-column:1/13;grid-row:15/18}
+  .g8{grid-column:1/13;grid-row:18/21}
+  .manifesto{padding:110px 0 90px}
+  .sec-head{margin-bottom:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+  .embers{display:none}
+}
+
+/* ---- centred layout (Dolev, 06.12) ---- */
+.sec-head{align-items:center;text-align:center}
+.sp-txt{align-items:center;text-align:center}
+.sp-txt .num{margin-inline:auto}
+.fc{justify-content:center;margin-inline:auto;text-align:center}
+.det{grid-template-columns:1fr;gap:64px}
+.det-side{position:static;align-items:center;text-align:center;max-width:820px;margin:0 auto}
+.det-img{width:100%;max-width:560px}
+.det-img .ph{aspect-ratio:16/11}
+.ledger{grid-template-columns:repeat(4,1fr);column-gap:40px;text-align:center}
+.ledger li{align-items:center}
+.flow .line{text-align:center}
+.line li{align-items:center}
+.line li::before{inset-inline-start:calc(50% - 8px)}
+.line li.hot::after{inset-inline-start:calc(50% - 16px)}
+.pkg{align-items:center;text-align:center}
+.pkg ul{width:100%}
+.pkg li,.acc summary{justify-content:center}
+.acc summary span{flex:0 1 auto}
+.acc-body{padding:2px 0 22px;align-items:center;text-align:center}
+.incl-one ul{text-align:center}
+.incl-one li{justify-content:center}
+.faq-list summary{justify-content:center;text-align:center}
+.faq-list summary span{flex:0 1 auto}
+.faq-list .a{margin:0 auto;text-align:center}
+.progress li{align-items:center;text-align:center}
+.field > label,.field > .lbl,legend{text-align:center;width:100%}
+.chips{justify-content:center}
+.check{justify-content:center}
+.form-card .nav{justify-content:center}
+.done{align-items:center;text-align:center}
+@media (max-width:1100px){.ledger{grid-template-columns:1fr 1fr}}
+@media (max-width:980px){.num{position:static}}
+@media (max-width:620px){.ledger{grid-template-columns:1fr}.line li{padding:0 0 40px;border:0;margin:0}.line li::before{top:auto;bottom:12px;inset-inline-start:calc(50% - 8px)}.line li.hot::after{display:none}}
+
+/* ---- one menu, always reachable (Dolev, 06.12) ---- */
+.top .cta{display:flex;gap:10px;align-items:center}
+.top .menu-btn{background:transparent;backdrop-filter:none;border-color:rgba(248,232,209,.3)}
+.pk-list{list-style:none;padding:0;margin-top:8px;width:100%;border-top:1px solid var(--hairline)}
+.pk-list li{padding:16px 0;border-bottom:1px solid var(--hairline);font:400 17px/1.4 var(--sans);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:14px}
+.pk-list li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--terracotta);flex-shrink:0}
+.pkg-menu{text-align:center;margin-top:56px}
+.pkg-menu a{display:inline-flex;align-items:center;gap:10px;font:400 24px/1.2 var(--serif);color:var(--stone);text-decoration:none;border-bottom:1px solid var(--terracotta);padding-bottom:6px;transition:color .2s,border-color .2s}
+.pkg-menu a:hover{color:var(--ink);border-color:var(--stone)}
+.pkg-menu a:hover .arr{transform:translateX(-4px)}
+.pkg-menu .arr{transition:transform .25s var(--ease)}
+.pkg-note{margin-top:28px}
+@media (max-width:620px){.top .cta .btn{padding:0 14px;font-size:13px}.top .brand img{height:34px}}
+
+
+/* ---- gallery: soft crossfade (Dolev, 06.12) ---- */
+.fade-sec{padding:0 0 128px}
+.fade-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:32px}
+.fade-ctl{display:flex;gap:12px}
+.car-btn{width:52px;height:52px;border-radius:50%;border:1px solid var(--hairline);background:transparent;color:var(--ink);font:400 20px/1 var(--sans);cursor:pointer;transition:border-color .3s,color .3s}
+.car-btn:hover{border-color:var(--stone);color:var(--stone)}
+.stage{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:var(--deep);outline:none;touch-action:pan-y}
+.stage:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.fs{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s cubic-bezier(.4,0,.2,1);z-index:0}
+.fs.on{opacity:1;z-index:1}
+.fs.out{opacity:0;z-index:0}
+.fs img{width:100%;height:100%;object-fit:cover;filter:sepia(.12) saturate(.92) contrast(1.04);user-select:none;-webkit-user-drag:none}
+.fdots{display:flex;justify-content:center;gap:10px;margin-top:28px}
+.fd{background:none;border:0;padding:14px 0;cursor:pointer;width:44px}
+.fd i{display:block;height:1px;background:var(--hairline);position:relative;overflow:hidden}
+.fd i::after{content:"";position:absolute;inset:0;background:var(--stone);transform:scaleX(0);transform-origin:right}
+.fd.on i::after{transform:scaleX(1);transition:transform var(--dur,5.5s) linear}
+.fd.past i::after{transform:scaleX(1)}
+.fd:hover i{background:var(--muted)}
+.stage.paused + .fdots .fd.on i::after{transition:none}
+@media (max-width:620px){.stage{aspect-ratio:4/5}.fd{width:26px}.fdots{gap:6px}.car-btn{width:44px;height:44px}.fade-sec{padding-bottom:110px}}
+@media (prefers-reduced-motion:reduce){.fs,.fs img{transition:none}.fs.on img{transform:none}}
+
+/* letter right after the manifesto */
+.manifesto{padding-bottom:40px}
+.manifesto + .letter{padding:120px 0 0}
+.letter + #how{padding-top:140px!important}
+@media (max-width:620px){.manifesto + .letter{padding-top:112px}.letter + #how{padding-top:112px!important}}
+
+/* how it works: text first, image below (Dolev, 06.12) */
+#how .spread,#how .spread.flip{grid-template-columns:1fr;gap:44px;max-width:980px;margin-inline:auto}
+#how .spread .sp-txt{order:0;max-width:640px;margin-inline:auto}
+#how .spread .sp-img,#how .spread.flip .sp-img{order:1}
+#how .sp-img .ph,#how .spread.flip .sp-img .ph{aspect-ratio:16/10}
+#how .spread + .spread{margin-top:120px}
+@media (max-width:620px){#how .sp-img .ph,#how .spread.flip .sp-img .ph{aspect-ratio:4/3}#how .spread + .spread{margin-top:90px}}
+
+/* section labels: hairline on both sides everywhere */
+.over::after{content:"";width:32px;height:1px;background:currentColor;opacity:.6}
+
+.det-q{text-align:center;margin:16px auto 0}
+
+/* gallery on phones: a swipeable strip that follows the finger */
+@media (max-width:760px){
+  .stage{aspect-ratio:auto;display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;background:none;border-radius:0;touch-action:pan-x pan-y;margin-inline:-20px;padding:0 7%;scroll-padding-inline:0}
+  .stage::-webkit-scrollbar{display:none}
+  .stage::after{display:none}
+  .fs,.fs.on,.fs.out{position:relative;inset:auto;flex:0 0 86%;aspect-ratio:4/5;z-index:auto;opacity:.5;transform:scale(.96);transition:opacity .45s var(--ease),transform .45s var(--ease);scroll-snap-align:center;scroll-snap-stop:always;border-radius:4px;overflow:hidden}
+  .fs.on{opacity:1;transform:none}
+  .fs img,.fs.on img{transform:none;transition:none}
+  .fs::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 85% 80% at 50% 45%,rgba(31,19,13,0) 55%,rgba(31,19,13,.38) 100%);outline:1px solid rgba(248,232,209,.14);outline-offset:-10px}
+  .fd.on i::after{transition:transform .35s var(--ease)}
+}
+@media (max-width:760px) and (prefers-reduced-motion:reduce){.fs{transform:none}}
+
+/* gallery head: centred title, no arrows */
+.fade-head{justify-content:center}
+
+/* phones: never show the white canvas around the page (bounce scroll, toolbar gap) */
+html::before{content:"";position:fixed;left:0;right:0;top:-100vh;bottom:-100vh;background:#2b1a12;z-index:-1;pointer-events:none}
+@media (max-width:620px){
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .mbar{background:#2b1a12;border-top:0}
+  .mbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:36px;background:linear-gradient(180deg,rgba(43,26,18,0),#2b1a12);pointer-events:none}
+  .mbar::after{content:"";position:absolute;left:0;right:0;top:100%;height:200px;background:#2b1a12;pointer-events:none}
+}
+
+/* no rubber-band bounce past the page ends (keeps hidden bars hidden) */
+html,body{overscroll-behavior-y:none}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="archmark" viewBox="0 0 56 30"><g id="archstones"></g></symbol></svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#hero" aria-label="FUOCO, לראש העמוד"><img src="img/logo-cream.png" alt="FUOCO"></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="#how">איך זה עובד</a>
+      <a href="#details">הפרטים הקטנים</a>
+      <a href="#packages">החבילות</a>
+      <a href="#faq">שאלות</a>
+    </nav>
+    <div class="cta"><a class="btn btn-ghost menu-btn" href="#menu">התפריט</a><a class="btn btn-primary" href="#book">בדיקת תאריך</a></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="slides" aria-hidden="true">
+    <div class="slide on" style="background-image:url(img/beet-pizza.jpg)"></div>
+    <div class="slide" style="background-image:url(img/leeks-close.jpg)"></div>
+    <div class="slide" style="background-image:url(img/figs.jpg)"></div>
+  </div>
+  <div class="hero-inner">
+    <img class="hero-logo rv" src="img/logo-cream.png" alt="FUOCO">
+    <p class="over both rv d1">אש חיה · חומרי גלם עונתיים</p>
+    <h1 class="d-xl rv d1">אירוח שמגיע אליכם</h1>
+    <p class="lead rv d2">אנחנו מגיעים עם הטאבון ומכינים הכול במקום, מול האורחים.</p>
+    <div class="actions rv d3">
+      <a class="btn btn-primary" href="#book">בדיקת תאריך <span class="arr">←</span></a>
+      <a class="btn btn-ghost" href="#menu">לתפריט</a>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <div class="facts"><span>לכל אירוע</span><b></b><span>בכל הארץ</span></div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="wrap">
+    <svg class="orn orn-top rv" viewBox="0 0 120 70" aria-hidden="true">
+      <g fill="none" stroke-width="10">
+        <path d="M14 66 A46 46 0 0 1 17.2 49" stroke="#a55228"/><path d="M18.6 45.8 A46 46 0 0 1 27 33.2" stroke="#ecb980"/>
+        <path d="M29.6 30.6 A46 46 0 0 1 41.6 22.4" stroke="#a55228"/><path d="M45 21 A46 46 0 0 1 58.4 20" stroke="#ecb980"/>
+        <path d="M61.6 20 A46 46 0 0 1 75 21" stroke="#a55228"/><path d="M78.4 22.4 A46 46 0 0 1 90.4 30.6" stroke="#ecb980"/>
+        <path d="M93 33.2 A46 46 0 0 1 101.4 45.8" stroke="#a55228"/><path d="M102.8 49 A46 46 0 0 1 106 66" stroke="#ecb980"/>
+      </g>
+      <path d="M60 64c-7 0-11-5-9-11 1-4 5-6 5-11 4 3 4 6 3 9 2-1 3-3 3-5 4 4 6 7 6 10 0 5-3 8-8 8z" fill="#f28b3c"/>
+    </svg>
+    <p class="d-m rv d1">פיצות שיוצאות מהטאבון, סלטים מהשוק מלווים בפוקאצ'ה חמה. הכול מוכן במקום, <em>מול האורחים</em>.</p>
+    <p class="over both lat rv d2" style="margin-top:52px">FUOCO</p>
+  </div>
+</section>
+
+<section class="letter" aria-label="נעים להכיר">
+  <div class="wrap">
+    <div class="paper rv">
+      <img class="seal" src="img/mark-dark.jpg" alt="" loading="lazy">
+      <p class="hello">נעים להכיר, אני דולב</p>
+      <div class="body">
+        <p>הכול התחיל אצלי מאהבה פשוטה לאוכל טוב ולאירוח חברים ומשפחה סביב השולחן. מהר מאוד הבנתי שכשמגישים אוכל שיוצא חם ישר מהטאבון, האווירה משתחררת וכולם מתאספים סביב האש.</p>
+        <p class="born">כך נולד FUOCO</p>
+        <p>בשבילי, כל ערב כזה הוא הזדמנות להביא אליכם אווירה של מסעדת בוטיק אינטימית, בלי שתצטרכו לעמוד במטבח או לדאוג לכלום. אנחנו מגיעים אליכם עם הטאבון וחומרי גלם עונתיים, פותחים עמדה ומגישים מנות מיוחדות ופיצות חמות לאורך הערב, כדי שאתם תוכלו להיות אורחים באירוע של עצמכם.</p>
+        <p class="invite"><a href="#book">שלחו לנו הודעה</a> ונתאים את התפריט לאירוע שלכם.</p>
+      </div>
+      <div class="sign"><b>דולב לוי</b><span>FUOCO</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="how" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="over rv">איך זה עובד</p>
+      <h2 class="d-l rv d1">אתם מארחים,<br>אנחנו מביאים את האש</h2>
+    </div>
+
+    <div class="spread">
+      <figure class="sp-img rv"><div class="ph"><img src="img/station.jpg" alt="עמדת FUOCO בגינה בשעת בין ערביים" loading="lazy"></div><figcaption class="fc">העמדה מוכנה: בצק שהתפיח, גבינות וירקות חתוכים, והטאבון כבר חם.</figcaption></figure>
+      <div class="sp-txt rv d1">
+        <p class="num">שלב 1</p>
+        <h3 class="d-s">מקימים עמדה</h3>
+        <span class="rule"></span>
+        <p class="lead">אנחנו מגיעים עם הטאבון, הציוד וחומרי הגלם, ומקימים עמדה בבית, בגינה או בכל מקום שתבחרו.</p>
+      </div>
+    </div>
+
+    <div class="spread flip">
+      <figure class="sp-img rv"><div class="ph"><img src="img/dough.jpg" alt="בצק נמתח עם שמנת עשבי תיבול ומוצרלה טרייה" loading="lazy"></div><figcaption class="fc">הפיצה הירוקה בדרך לאש: שמנת עשבי תיבול ומוצרלה טרייה.</figcaption></figure>
+      <div class="sp-txt rv d1">
+        <p class="num">שלב 2</p>
+        <h3 class="d-s">מכינים מול האורחים</h3>
+        <span class="rule"></span>
+        <p class="lead">את הבצק אנחנו מותחים במקום, מול האורחים. כל פיצה נכנסת לאש ויוצאת חמה.</p>
+      </div>
+    </div>
+
+    <div class="spread">
+      <figure class="sp-img rv"><div class="ph"><img src="img/saucing.jpg" alt="הגשת פיצה ירוקה עם אורוגולה ושום קונפי" loading="lazy"></div><figcaption class="fc">שום קונפי ואורוגולה טרייה, רגע לפני שהפיצה יוצאת לעמדה.</figcaption></figure>
+      <div class="sp-txt rv d1">
+        <p class="num">שלב 3</p>
+        <h3 class="d-s">אתם נהנים מהאירוח</h3>
+        <span class="rule"></span>
+        <p class="lead">אנחנו מגישים בעמדת בופה לאורך כל האירוח, ואתם נשארים עם האורחים.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="interlude" aria-label="מהשוק">
+  <div class="bg" id="parallax"></div>
+  <div class="q">
+    <p class="over both rv">מהשוק</p>
+    <p class="d-l rv d1">חומרי גלם עונתיים,<br>ישר אל האש</p>
+  </div>
+</section>
+
+<section class="pad warm" id="details">
+  <div class="wrap det">
+    <div class="det-side rv">
+      <p class="over">הפרטים הקטנים</p>
+      <h2 class="d-m">חושבים על הכול מראש,<br>כדי שאתם תהיו עם האורחים</h2>
+      <figure class="det-img"><div class="ph"><img src="img/confit.jpg" alt="כרישה וארטישוק ירושלמי בשמן זית" loading="lazy"></div><figcaption class="fc">כרישה וארטישוק ירושלמי בשמן זית, הרבה לפני שהם פוגשים את האש.</figcaption></figure>
+    </div>
+    <h3 class="d-s det-q rv">אז איך הכול קורה?</h3>
+    <ul class="ledger"><li class="rv"><h3>שיחת היכרות</h3><p>עוברים יחד על המקום, התפריט והעדפות האורחים, והאירוח נבנה סביבכם.</p></li><li class="rv d1"><h3>מוודאים שהמקום מתאים</h3><p>מקום לעמדה, גישה, חשמל ומזג האוויר. בודקים הכול לפני יום האירוח.</p></li><li class="rv"><h3>מגיעים מוקדם</h3><p>העמדה מוקמת והטאבון חם לפני שהאורחים הראשונים נכנסים.</p></li><li class="rv d1"><h3>נמתח במקום</h3><p>הבצק נמתח מול האורחים ונכנס לאש, פיצה אחרי פיצה.</p></li><li class="rv"><h3>מוצרים טריים בלבד</h3><p>התפריט מתעדכן לפי מה שטרי באותו שבוע, כדי שכל מנה תהיה בעונה.</p></li><li class="rv d1"><h3>אנחנו ליד האש</h3><p>צוות קטן ואישי, שעומד ליד הטאבון לאורך כל האירוח.</p></li><li class="rv"><h3>עמדה שנעים להסתכל עליה</h3><p>שולחן עבודה מסודר ונקי, שהופך לחלק מהאווירה.</p></li><li class="rv d1"><h3>משאירים נקי</h3><p>בסיום מקפלים את העמדה ומשאירים את המקום כמו שקיבלנו אותו.</p></li></ul>
+  </div>
+</section>
+
+<section class="pad" id="packages">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="over both rv">החבילות</p>
+      <h2 class="d-l rv d1">אירוח מלא או עמדת פיצה</h2>
+    </div>
+    <div class="pkgs">
+      <article class="pkg rv">
+        <h3 class="d-m">אירוח מלא</h3>
+        <p class="lead">ארוחה מלאה מהטאבון, מהפתיחה ועד הקינוח.</p>
+        <ul class="pk-list">
+          <li>פוקאצ'ה חמה</li>
+          <li>סלטים מהשוק</li>
+          <li>הפיצות מהתפריט</li>
+          <li>טירמיסו לסיום</li>
+        </ul>
+      </article>
+      <div class="vr" aria-hidden="true"></div>
+      <article class="pkg rv d1">
+        <h3 class="d-m">עמדת פיצה</h3>
+        <p class="lead">פיצות מהטאבון, אחת אחרי השנייה, לאורך האירוח.</p>
+        <ul class="pk-list">
+          <li>הפיצות מהתפריט</li>
+        </ul>
+      </article>
+    </div>
+    <p class="pkg-menu rv"><a href="#menu">לכל המנות בתפריט <span class="arr">←</span></a></p>
+    <p class="small pkg-note rv">בשתי החבילות: עמדת בופה והגשה לאורך כל האירוח. המחיר נקבע לפי מספר האורחים ומקום האירוע, ונשלח אליכם אחרי שיחה קצרה.</p>
+  </div>
+</section>
+
+<section id="menu" style="padding-bottom:128px">
+  <div class="wrap">
+    <div class="menu-card rv">
+      <div class="sec-head center" style="margin-bottom:0">
+        <svg class="mark" viewBox="0 0 56 30" aria-hidden="true"><use href="#archmark"/></svg>
+        <h2 class="d-xl">התפריט</h2>
+        <p class="lead">אש חיה, חומרי גלם עונתיים</p>
+      </div>
+      <div class="menu-cols">
+        <div class="mcol">
+          <div class="mgroup">
+            <h3>מהטאבון</h3>
+            <div class="dish"><h4>פוקאצ'ה חמה</h4><p>שמנת מתובלת, שום קונפי, סלסת עגבניות ופלפל קלוי</p></div>
+          </div>
+          <div class="mgroup">
+            <h3>מהשוק</h3>
+            <div class="dish"><h4>סלט עגבניות</h4><p>עגבניות טריות וחרוכות, סטרצ'טלה, פלפל חריף, זעתר ודיבס ענבים</p></div>
+            <div class="dish"><h4>כרישה וארטישוק ירושלמי</h4><p>חרוכים על קרם לאבנה, עם חמאה חומה, שקדים קלויים, שום קונפי ובצל ירוק</p></div>
+            <div class="dish"><h4>סלט קיסר</h4><p>לקט חסות, קרוטונים, בצל סגול, פקורינו, איולי ריווין ואנשובי</p></div>
+            <div class="dish"><h4>סלק חרוך</h4><p>תפוח עץ טרי, אורוגולה ואגוזי מלך</p></div>
+          </div>
+        </div>
+        <div class="mcol">
+          <div class="mgroup">
+            <h3>מהאש</h3>
+            <p class="sub">כל הפיצות עם מוצרלה טרייה ופקורינו</p>
+            <div class="dish"><h4>מרגריטה</h4><p>רוטב עגבניות, בזיליקום ושמן זית</p></div>
+            <div class="dish"><h4>ים תיכונית</h4><p>רוטב עגבניות, ארטישוק ואנשובי</p></div>
+            <div class="dish"><h4>פטריות</h4><p>רוטב שמנת, פטריות חרוכות וטריות ושמן כמהין</p></div>
+            <div class="dish"><h4>ירוקה</h4><p>שמנת עשבי תיבול, שום קונפי, אורוגולה וטבסקו ירוק</p></div>
+            <div class="dish"><h4>ריבת צ'ילי</h4><p>רוטב שמנת, ריבת צ'ילי וגבינת עיזים</p></div>
+            <div class="dish"><h4>תירס</h4><p>רוטב שמנת, תירס חרוך, שאטה ובצל ירוק</p></div>
+          </div>
+          <div class="mgroup">
+            <h3>לסיום</h3>
+            <div class="dish"><h4>טירמיסו</h4></div>
+          </div>
+        </div>
+      </div>
+      <p class="small menu-note">התפריט משתנה לפי מה שטרי בשוק באותו שבוע, כדי שכל מה שמגיע אליכם יהיה בעונה.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fade-sec" aria-label="גלריה">
+  <div class="wrap">
+    <div class="fade-head">
+      <p class="over both rv">מהאירוחים</p>
+    </div>
+    <div class="stage rv" id="stage" tabindex="0" aria-roledescription="קרוסלה" aria-label="תמונות מהאירוחים">
+      <figure class="fs on"><img src="img/focaccia.jpg" alt="פוקאצ'ה חמה מהטאבון עם שמנת מתובלת וסלסת עגבניות" draggable="false"></figure>
+      <figure class="fs"><img src="img/tomato.jpg" alt="סלט עגבניות טריות וחרוכות עם סטרצ'טלה" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/figs.jpg" alt="תאנים חרוכות עם גבינה ותימין" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/leeks-plate.jpg" alt="כרישה וארטישוק ירושלמי חרוכים על קרם לאבנה" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/confit.jpg" alt="כרישה וארטישוק ירושלמי בשמן זית" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/caesar.jpg" alt="סלט קיסר עם פקורינו ובצל סגול" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/bowls.jpg" alt="קרם לאבנה עם עגבניות מגורדות ושום קונפי" loading="lazy" draggable="false"></figure>
+      <figure class="fs"><img src="img/leeks-close.jpg" alt="כרישה חרוכה עם שקדים קלויים ובצל ירוק" loading="lazy" draggable="false"></figure>
+    </div>
+    <div class="fdots" id="fdots"><button type="button" class="fd on" aria-label="תמונה 1"><i></i></button><button type="button" class="fd" aria-label="תמונה 2"><i></i></button><button type="button" class="fd" aria-label="תמונה 3"><i></i></button><button type="button" class="fd" aria-label="תמונה 4"><i></i></button><button type="button" class="fd" aria-label="תמונה 5"><i></i></button><button type="button" class="fd" aria-label="תמונה 6"><i></i></button><button type="button" class="fd" aria-label="תמונה 7"><i></i></button><button type="button" class="fd" aria-label="תמונה 8"><i></i></button></div>
+  </div>
+</section>
+
+<section id="included" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="incl incl-one">
+      <div class="rv">
+        <h2 class="d-s">מה אנחנו מביאים</h2>
+        <ul>
+          <li>עמדת טאבון, ציוד וגז</li>
+          <li>חומרי גלם עונתיים</li>
+          <li>עמדת בופה וכלי הגשה</li>
+          <li>הכנה במקום והגשה לאורך האירוח</li>
+          <li>ניקיון העמדה ופינוי בסיום</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head center" style="margin-bottom:56px">
+      <p class="over both rv">שאלות קטנות</p>
+      <h2 class="d-m rv d1">מה ששואלים אותנו לפני האירוח</h2>
+    </div>
+    <div class="faq-list rv">
+      <details><summary><span>מה צריך להכין לנו?</span><i aria-hidden="true"></i></summary><p class="a">מקום לעמדה וגישה נוחה אליו. את הטאבון, הציוד, הגז וחומרי הגלם אנחנו מביאים, ואת פרטי המקום מתאמים איתכם מראש.</p></details>
+      <details><summary><span>האירוע בחוץ. זה מתאים?</span><i aria-hidden="true"></i></summary><p class="a">מאוד. הטאבון מרגיש בבית בגינה, במרפסת או בחצר. לפני האירוע נעבור יחד על המקום ועל מזג האוויר, ונבחר את המיקום הנכון לעמדה.</p></details>
+      <details><summary><span>יש מנות צמחוניות?</span><i aria-hidden="true"></i></summary><p class="a">רוב הפיצות והסלטים בתפריט צמחוניים, וגם הפוקאצ'ה. ספרו לנו בשיחה על העדפות ואלרגיות, ונעבור יחד על התפריט.</p></details>
+      <details><summary><span>איך נקבע המחיר?</span><i aria-hidden="true"></i></summary><p class="a">לפי מספר האורחים ומקום האירוע. אחרי שיחה קצרה תקבלו הצעת מחיר מסודרת, עם כל מה שכלול בה.</p></details>
+      <details><summary><span>לאן אתם מגיעים?</span><i aria-hidden="true"></i></summary><p class="a">לכל הארץ, לבית, לגינה או לכל חלל שתבחרו.</p></details>
+      <details><summary><span>מתי כדאי לפנות?</span><i aria-hidden="true"></i></summary><p class="a">ברגע שיש תאריך, או אפילו כיוון. ככה נוכל לשמור לכם את היום. אפשר לבדוק זמינות כבר עכשיו, בטופס למטה.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head center" style="margin-bottom:64px">
+      <p class="over both rv">בדיקת תאריך</p>
+      <h2 class="d-l rv d1">בואו נבדוק תאריך</h2>
+      <p class="lead rv d2" style="max-width:620px">ספרו לנו על האירוע ובחרו מתי נוח לכם שנתקשר. אחרי שיחה קצרה תקבלו הצעת מחיר.</p>
+      <ul class="assure rv d3"><li>שיחה קצרה, בזמן שנוח לכם</li><li>הצעת מחיר מסודרת אחרי השיחה</li><li>אפשר גם בוואטסאפ</li></ul>
+    </div>
+
+    <div class="form-card rv">
+      <form id="lead" novalidate>
+        <ol class="progress" aria-label="שלבי הטופס">
+          <li class="on" data-p="1"><span>01</span>האירוע</li>
+          <li data-p="2"><span>02</span>שיחה</li>
+          <li data-p="3"><span>03</span>פרטים</li>
+        </ol>
+
+        <div class="pane on" data-step="1">
+          <fieldset class="field" id="f-type">
+            <legend>סוג האירוע</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="type" value="יום הולדת"><span>יום הולדת</span></label>
+              <label class="chip"><input type="radio" name="type" value="אירוסין"><span>אירוסין</span></label>
+              <label class="chip"><input type="radio" name="type" value="בר / בת מצווה"><span>בר / בת מצווה</span></label>
+              <label class="chip"><input type="radio" name="type" value="מפגש חברים"><span>מפגש חברים</span></label>
+              <label class="chip"><input type="radio" name="type" value="אירוע חברה"><span>אירוע חברה</span></label>
+              <label class="chip"><input type="radio" name="type" value="אחר"><span>אחר</span></label>
+            </div>
+            <input type="text" id="typeOther" class="hidden" placeholder="איזה אירוע?" aria-label="סוג אירוע אחר">
+            <p class="err">בחרו סוג אירוע</p>
+          </fieldset>
+
+          <div class="row2">
+            <div class="field" id="f-date">
+              <label for="date">תאריך האירוע</label>
+              <input type="date" id="date">
+              <label class="check"><input type="checkbox" id="flex"> התאריך גמיש</label>
+              <p class="err">בחרו תאריך, או סמנו שהוא גמיש</p>
+            </div>
+            <div class="field">
+              <label for="time">שעת התחלה משוערת <span class="opt">אופציונלי</span></label>
+              <input type="time" id="time" step="900">
+            </div>
+          </div>
+
+          <div class="field" id="f-place">
+            <label for="place">איפה האירוע</label>
+            <input type="text" id="place" placeholder="עיר או יישוב" autocomplete="address-level2">
+            <p class="err">כתבו עיר או יישוב</p>
+          </div>
+
+          <div class="row2">
+            <div class="field" id="f-adults">
+              <label for="adults">מספר מבוגרים</label>
+              <input type="number" id="adults" min="1" inputmode="numeric" placeholder="למשל 30">
+              <p class="err">כתבו את מספר המבוגרים</p>
+            </div>
+            <div class="field">
+              <label for="kids">ילדים בגילאי 3 עד 12 <span class="opt">אופציונלי</span></label>
+              <input type="number" id="kids" min="0" inputmode="numeric" placeholder="0">
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>מה מעניין אתכם <span class="opt">אופציונלי</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="pkg" value="אירוח מלא"><span>אירוח מלא</span></label>
+              <label class="chip"><input type="radio" name="pkg" value="עמדת פיצה"><span>עמדת פיצה</span></label>
+              <label class="chip"><input type="radio" name="pkg" value="לא ידוע"><span>נחליט בשיחה</span></label>
+            </div>
+          </fieldset>
+
+          <div class="nav"><span></span><button type="button" class="btn btn-primary" data-next>להמשך <span class="arr">←</span></button></div>
+        </div>
+
+        <div class="pane" data-step="2">
+          <fieldset class="field" id="f-day">
+            <legend>באיזה יום נוח לכם שנתקשר?</legend>
+            <div class="chips days" id="days"></div>
+            <p class="err">בחרו יום</p>
+          </fieldset>
+          <fieldset class="field" id="f-slot">
+            <legend>ובאיזו שעה?</legend>
+            <div class="chips" id="slots"><p class="small">בחרו קודם יום</p></div>
+            <p class="err">בחרו חלון שעות</p>
+          </fieldset>
+          <p class="small">נתקשר אליכם בחלון השעות שבחרתם.</p>
+          <div class="nav"><button type="button" class="btn btn-ghost" data-back>חזרה</button><button type="button" class="btn btn-primary" data-next>להמשך <span class="arr">←</span></button></div>
+        </div>
+
+        <div class="pane" data-step="3">
+          <div class="row2">
+            <div class="field" id="f-name">
+              <label for="name">שם</label>
+              <input type="text" id="name" autocomplete="name" placeholder="שם מלא">
+              <p class="err">כתבו את השם שלכם</p>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone">טלפון</label>
+              <input type="tel" id="phone" autocomplete="tel" inputmode="tel" placeholder="050-0000000" dir="ltr" style="text-align:right">
+              <p class="err">כתבו מספר טלפון תקין</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="source">איך שמעתם עלינו <span class="opt">אופציונלי</span></label>
+            <select id="source">
+              <option value="">בחרו</option>
+              <option>אינסטגרם</option>
+              <option>פייסבוק</option>
+              <option>המלצה</option>
+              <option>לקוח חוזר</option>
+              <option>גוגל</option>
+              <option>אחר</option>
+            </select>
+          </div>
+          <div class="field hidden" id="f-ref">
+            <label for="ref">ממי קיבלתם המלצה? <span class="opt">אופציונלי</span></label>
+            <input type="text" id="ref" placeholder="שם">
+          </div>
+          <div class="field">
+            <label for="notes">משהו שחשוב שנדע <span class="opt">אופציונלי</span></label>
+            <textarea id="notes" placeholder="צמחונים, אלרגיות, הפתעה, אירוע בחוץ…"></textarea>
+          </div>
+          <input type="text" name="company" id="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="nav"><button type="button" class="btn btn-ghost" data-back>חזרה</button><button type="button" class="btn btn-primary" id="submit">שליחת הפרטים <span class="arr">←</span></button></div>
+          <p class="small">מעדיפים וואטסאפ? <a class="wa-link" id="send" href="https://wa.me/972509090054" target="_blank" rel="noopener">שליחה בוואטסאפ</a></p>
+        </div>
+      </form>
+
+      <div class="done" id="done" aria-live="polite">
+        <h3 class="d-s">תודה, הפרטים אצלנו</h3>
+        <p class="lead" id="doneText"></p>
+        <p class="small">נשמח להביא את האש אליכם</p>
+      </div>
+
+      <div class="done" id="alt" aria-live="polite">
+        <h3 class="d-s">נשלח את הפרטים בוואטסאפ</h3>
+        <p class="lead">ההודעה מוכנה עם כל מה שמילאתם. לחיצה אחת, ושולחים.</p>
+        <div class="summary" id="summary"></div>
+        <div class="nav" style="justify-content:flex-start">
+          <a class="btn btn-primary" id="sendAgain" href="https://wa.me/972509090054" target="_blank" rel="noopener">שליחה בוואטסאפ</a>
+          <button type="button" class="btn btn-ghost" id="copy">העתקה</button>
+        </div>
+        <p class="small">אפשר גם לשלוח את הפרטים למספר <span dir="ltr">050-909-0054</span>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="img/logo-cream.png" alt="FUOCO">
+    <p class="d-xs">נשמח להביא את האש אליכם</p>
+    <div class="links">
+        <a href="https://wa.me/972509090054" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.24 8.24 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
+        <a href="https://www.instagram.com/erev_pizza/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+        <a href="https://www.facebook.com/erevpizza" target="_blank" rel="noopener" aria-label="פייסבוק"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z"/></svg></a>
+      </div>
+    <p class="small"><a class="wa-link" style="color:var(--muted)" href="tel:+972509090054" dir="ltr">050-909-0054</a> · לכל אירוע · בכל הארץ</p>
+    <p class="copy">© 2026 FUOCO · אש חיה, חומרי גלם עונתיים</p>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn btn-primary" href="#book">בדיקת תאריך</a></div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function(s,r){return (r||document).querySelector(s)};
+  var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  // stone-arch mark
+  var st='';
+  for (var k=0;k<7;k++){var a=Math.PI*(k+.5)/7,x=28+22*Math.cos(a),y=28-22*Math.sin(a);
+    st+='<rect x="'+(x-4.5).toFixed(2)+'" y="'+(y-3).toFixed(2)+'" width="9" height="6" rx="1.6" fill="'+(k%2?'#ecb980':'#a55228')+'" transform="rotate('+(90-a*180/Math.PI).toFixed(1)+' '+x.toFixed(2)+' '+y.toFixed(2)+')"/>';}
+  var as=document.getElementById('archstones'); if (as) as.innerHTML=st;
+
+  // hero slideshow
+  var slides = $$('.slide'), si = 0;
+  if (!reduce && slides.length > 1) setInterval(function(){
+    slides[si].classList.remove('on'); si = (si+1) % slides.length;
+    void slides[si].offsetWidth; slides[si].classList.add('on');
+  }, 6500);
+
+
+  // reveal
+  var els = $$('.rv');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if (x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+  setTimeout(function(){ $$('.hero .rv').forEach(function(el){ el.classList.add('in'); }); }, 80);
+
+  // header, mobile bar, parallax
+  var top = $('#top'), mbar = $('#mbar'), book = $('#book'), par = $('#parallax');
+  function onScroll(){
+    var y = window.scrollY;
+    top.classList.toggle('solid', y > 60);
+    var r = book.getBoundingClientRect();
+    // hidden at the top, and from the booking form all the way to the end of the page
+    mbar.classList.toggle('away', y < 400 || r.top < document.documentElement.clientHeight * 0.9);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+
+  // ---------- gallery crossfade ----------
+  (function(){
+    var stage = document.getElementById('stage'); if (!stage) return;
+    var slides = Array.prototype.slice.call(stage.querySelectorAll('.fs'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('#fdots .fd'));
+    var cur = 0, timer = null, hold = false, seen = false, DUR = 5500;
+    var mq = window.matchMedia ? matchMedia('(max-width:760px)') : {matches:false};
+    function mobile(){ return mq.matches; }
+    function mark(i){
+      slides.forEach(function(sl, k){ sl.classList.toggle('on', k === i); sl.classList.remove('out'); });
+      dots.forEach(function(d, k){ d.classList.toggle('on', k === i); d.classList.toggle('past', k < i); });
+      cur = i;
+    }
+    function nearest(){
+      var r = stage.getBoundingClientRect(), mid = r.left + r.width / 2, best = 0, bd = Infinity;
+      slides.forEach(function(sl, k){ var q = sl.getBoundingClientRect(), d = Math.abs(q.left + q.width / 2 - mid); if (d < bd){ bd = d; best = k; } });
+      return best;
+    }
+    function show(i){
+      i = (i + slides.length) % slides.length;
+      if (mobile()){
+        var r = stage.getBoundingClientRect(), q = slides[i].getBoundingClientRect();
+        stage.scrollBy({left: (q.left + q.width / 2) - (r.left + r.width / 2), behavior: reduce ? 'auto' : 'smooth'});
+        mark(i); return;
+      }
+      if (i === cur) return;
+      var img = slides[i].querySelector('img'); if (img.loading === 'lazy') img.loading = 'eager';
+      slides[cur].classList.remove('on'); slides[cur].classList.add('out');
+      var old = slides[cur]; setTimeout(function(){ old.classList.remove('out'); }, 1900);
+      slides[i].classList.add('on');
+      dots.forEach(function(d, k){ d.classList.remove('on'); d.classList.toggle('past', k < i); });
+      void dots[i].offsetWidth; dots[i].classList.add('on');
+      cur = i; restart();
+    }
+    function restart(){ clearTimeout(timer); timer = null; if (!reduce && seen && !hold && !mobile()) timer = setTimeout(function(){ show(cur + 1); }, DUR); }
+    document.documentElement.style.setProperty('--dur', (DUR/1000) + 's');
+    dots.forEach(function(d, k){ d.addEventListener('click', function(){ show(k); }); });
+    stage.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowLeft'){ e.preventDefault(); show(cur + 1); }
+      if (e.key === 'ArrowRight'){ e.preventDefault(); show(cur - 1); }
+    });
+    // swipe
+    var x0 = null;
+    stage.addEventListener('pointerdown', function(e){ x0 = mobile() ? null : e.clientX; });
+    stage.addEventListener('pointerup', function(e){ if (x0 === null) return; var dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) show(dx < 0 ? cur + 1 : cur - 1); });
+    // pause on hover / touch
+    var sec = stage.closest('.fade-sec');
+    function pause(){ hold = true; stage.classList.add('paused'); clearTimeout(timer); timer = null; }
+    function resume(){ hold = false; stage.classList.remove('paused'); restart(); }
+    stage.addEventListener('pointerenter', function(e){ if (e.pointerType === 'mouse') pause(); });
+    stage.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse') resume(); });
+    // mobile: the images follow the finger (native scroll-snap); dots track the scroll
+    var st = null;
+    stage.addEventListener('scroll', function(){ if (!mobile()) return; clearTimeout(st); st = setTimeout(function(){ var k = nearest(); if (k !== cur) mark(k); }, 60); }, {passive:true});
+    function onMode(){ stage.scrollLeft = 0; mark(0); restart(); }
+    if (mq.addEventListener) mq.addEventListener('change', onMode); else if (mq.addListener) mq.addListener(onMode);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen = es[0].isIntersecting; restart(); }, {threshold:.4}).observe(stage);
+    else { seen = true; restart(); }
+  })();
+
+  // ---------- form ----------
+  var WA = '972509090054';
+  // כתובת ה-Web App של Google Apps Script. ריק = שליחה בוואטסאפ בלבד.
+  var ENDPOINT = '';
+  var pad = function(n){return (n<10?'0':'')+n};
+  var today = new Date();
+  $('#date').min = today.getFullYear()+'-'+pad(today.getMonth()+1)+'-'+pad(today.getDate());
+
+  $$('input[name=type]').forEach(function(r){r.addEventListener('change',function(){
+    $('#typeOther').classList.toggle('hidden', r.value!=='אחר' || !r.checked);
+  })});
+  $('#source').addEventListener('change',function(){ $('#f-ref').classList.toggle('hidden', this.value!=='המלצה'); });
+  $('#flex').addEventListener('change',function(){ $('#date').disabled = this.checked; });
+
+  var heDay = new Intl.DateTimeFormat('he-IL',{weekday:'short'});
+  var heLong = new Intl.DateTimeFormat('he-IL',{weekday:'long'});
+  var WIN = [[9,11],[11,13],[13,15],[15,17],[17,19],[19,21]];
+  function windowsFor(d){
+    var list = d.getDay()===5 ? WIN.slice(0,2) : WIN.slice();
+    var now = new Date();
+    if (d.toDateString()===now.toDateString()) list = list.filter(function(w){return w[0] > now.getHours()+0.5});
+    return list;
+  }
+  var daysEl = $('#days'), days = [];
+  for (var i=0, d=new Date(); days.length<10 && i<14; i++){
+    var x = new Date(d.getFullYear(), d.getMonth(), d.getDate()+i);
+    if (x.getDay()===6) continue;
+    if (!windowsFor(x).length) continue;
+    days.push(x);
+  }
+  days.forEach(function(x,idx){
+    var lab = document.createElement('label'); lab.className='chip';
+    var inp = document.createElement('input'); inp.type='radio'; inp.name='day'; inp.value=idx;
+    var sp = document.createElement('span');
+    var sm = document.createElement('small');
+    var t = new Date(); var isToday = x.toDateString()===t.toDateString();
+    var tm = new Date(t.getFullYear(),t.getMonth(),t.getDate()+1).toDateString()===x.toDateString();
+    sm.textContent = isToday ? 'היום' : tm ? 'מחר' : heDay.format(x);
+    var b = document.createElement('b'); b.textContent = x.getDate()+'.'+(x.getMonth()+1);
+    sp.appendChild(sm); sp.appendChild(b); lab.appendChild(inp); lab.appendChild(sp); daysEl.appendChild(lab);
+    inp.addEventListener('change', function(){ renderSlots(x); });
+  });
+  function renderSlots(x){
+    var el = $('#slots'); el.innerHTML='';
+    windowsFor(x).forEach(function(w){
+      var lab=document.createElement('label'); lab.className='chip';
+      var inp=document.createElement('input'); inp.type='radio'; inp.name='slot'; inp.value=pad(w[0])+':00–'+pad(w[1])+':00';
+      var sp=document.createElement('span'); sp.textContent=inp.value; sp.dir='ltr';
+      lab.appendChild(inp); lab.appendChild(sp); el.appendChild(lab);
+      inp.addEventListener('change', update);
+    });
+    update();
+  }
+
+  var step = 1;
+  function show(n){
+    step = n;
+    $$('.pane').forEach(function(p){p.classList.toggle('on', +p.dataset.step===n)});
+    $$('.progress li').forEach(function(l){l.classList.toggle('on', +l.dataset.p<=n)});
+    var c = $('.form-card'); var top = c.getBoundingClientRect().top;
+    if (top < 80) window.scrollTo({top: top + window.scrollY - 100, behavior:'smooth'});
+  }
+  function bad(id, isBad){ $(id).classList.toggle('bad', !!isBad); return !isBad; }
+  function val(name){ var c=$('input[name='+name+']:checked'); return c?c.value:''; }
+  function validate(n){
+    var ok = true;
+    if (n===1){
+      var t = val('type'); if (t==='אחר' && $('#typeOther').value.trim()) t='x';
+      ok = bad('#f-type', !t || (t==='אחר')) && ok;
+      ok = bad('#f-date', !$('#flex').checked && !$('#date').value) && ok;
+      ok = bad('#f-place', !$('#place').value.trim()) && ok;
+      var a = +$('#adults').value;
+      ok = bad('#f-adults', !(a>=1)) && ok;
+    }
+    if (n===2){
+      ok = bad('#f-day', !val('day')) && ok;
+      ok = bad('#f-slot', !val('slot')) && ok;
+    }
+    if (n===3){
+      ok = bad('#f-name', $('#name').value.trim().length<2) && ok;
+      var p = $('#phone').value.replace(/[^\d+]/g,'').replace(/^\+972/,'0');
+      ok = bad('#f-phone', !/^0\d{8,9}$/.test(p)) && ok;
+    }
+    if (!ok){ var e=$('.pane.on .bad'); if(e) e.scrollIntoView({behavior:'smooth',block:'center'}); }
+    return ok;
+  }
+  $$('[data-next]').forEach(function(b){b.addEventListener('click',function(){ if(validate(step)) show(step+1); })});
+  $$('[data-back]').forEach(function(b){b.addEventListener('click',function(){ show(step-1); })});
+  $('#lead').addEventListener('input', function(e){ var f=e.target.closest('.field'); if(f) f.classList.remove('bad'); update(); });
+  $('#lead').addEventListener('change', function(e){ var f=e.target.closest('.field'); if(f) f.classList.remove('bad'); update(); });
+  $('#lead').addEventListener('submit', function(e){ e.preventDefault(); });
+
+  function fmtDate(s){ if(!s) return ''; var p=s.split('-'); return +p[2]+'.'+(+p[1])+'.'+p[0]; }
+  function callText(){
+    var di = val('day'), sl = val('slot'); if(di==='') return '';
+    var x = days[+di]; var hm = sl ? sl.split('–') : null;
+    return heLong.format(x)+' '+x.getDate()+'.'+(x.getMonth()+1)+(hm?', בין '+hm[0]+' ל-'+hm[1]:'');
+  }
+  function message(){
+    var name = $('#name').value.trim();
+    var t = val('type'); if (t==='אחר') t = $('#typeOther').value.trim() || 'אירוע';
+    var d = $('#date').value, tm = $('#time').value, place = $('#place').value.trim();
+    var adults = $('#adults').value, kids = +($('#kids').value||0);
+    var src = $('#source').value, ref = $('#ref').value.trim(), notes = $('#notes').value.trim();
+    var pkg = val('pkg'), call = callText(), phone = $('#phone').value.trim();
+
+    var when = $('#flex').checked
+      ? (d ? ', בערך ב-'+fmtDate(d)+' (התאריך עוד גמיש)' : '. התאריך עוד גמיש')
+      : (d ? ' ב-'+fmtDate(d) : '');
+    var lines = [];
+    lines.push('היי דולב,');
+    lines.push('אני '+(name||'')+', ואשמח לבדוק אם אתם פנויים ל'+t+' שאנחנו מתכננים'+when+(/[.)]$/.test(when)?'':'.'));
+    var who = 'נהיה בערך '+adults+' מבוגרים'+(kids>0?' ו-'+kids+' ילדים':'')+(place?', ב'+place:'')+(tm?', בסביבות '+tm:'')+'.';
+    lines.push(who);
+    if (pkg==='אירוח מלא') lines.push('חשבנו על אירוח מלא, עם כל הארוחה מהטאבון.');
+    else if (pkg==='עמדת פיצה') lines.push('חשבנו על עמדת פיצה.');
+    else lines.push('נשמח להתייעץ איתך מה מתאים לנו.');
+    if (notes) lines.push('עוד משהו שחשוב לי שתדע: '+notes);
+    if (src==='המלצה') lines.push('קיבלתי עליכם המלצה'+(ref?' מ'+ref:'')+'.');
+    else if (src==='לקוח חוזר') lines.push('כבר אירחתם אותנו בעבר, ונשמח מאוד לחזור.');
+    else if (src && src!=='אחר') lines.push('הגעתי אליכם דרך '+src+'.');
+    if (call) lines.push('נוח לי שתחזור אליי ב'+call+(phone?', במספר '+phone:'')+'.');
+    else if (phone) lines.push('אפשר לחזור אליי במספר '+phone+'.');
+    lines.push('');
+    lines.push('תודה, מחכה לשמוע ממך'+(name?',\n'+name:''));
+    return lines.join('\n');
+  }
+  function update(){
+    var href = 'https://wa.me/'+WA+'?text='+encodeURIComponent(message());
+    $('#send').href = href; $('#sendAgain').href = href;
+  }
+  update();
+
+  function payload(){
+    var t = val('type'); if (t==='אחר') t = $('#typeOther').value.trim() || 'אחר';
+    var di = val('day'), x = di!=='' ? days[+di] : null;
+    return {
+      name: $('#name').value.trim(), phone: $('#phone').value.trim(), eventType: t,
+      eventDate: fmtDate($('#date').value), flexible: $('#flex').checked ? 'כן' : '',
+      time: $('#time').value, place: $('#place').value.trim(),
+      adults: $('#adults').value, kids: $('#kids').value || '0',
+      source: $('#source').value, ref: $('#source').value==='המלצה' ? $('#ref').value.trim() : '',
+      interest: val('pkg') || 'לא ידוע',
+      callDay: x ? heLong.format(x)+' '+x.getDate()+'.'+(x.getMonth()+1)+'.'+x.getFullYear() : '',
+      callWindow: val('slot'), notes: $('#notes').value.trim(),
+      page: 'דף הנחיתה', company: $('#company').value
+    };
+  }
+  function showPanel(id){
+    $('#lead').classList.add('hidden');
+    $(id).classList.add('on');
+    var c = $('.form-card'); var tp = c.getBoundingClientRect().top;
+    if (tp < 80) window.scrollTo({top: tp + window.scrollY - 100, behavior:'smooth'});
+  }
+  function showAlt(){
+    update();
+    $('#summary').textContent = message();
+    showPanel('#alt');
+  }
+  $('#submit').addEventListener('click', function(){
+    if (!validate(3)) return;
+    if (!ENDPOINT) { showAlt(); return; }
+    var b = this; b.disabled = true; b.textContent = 'שולחים…';
+    var done = false;
+    var timer = setTimeout(function(){ if(!done){ done = true; showAlt(); } }, 15000);
+    fetch(ENDPOINT, { method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload()) })
+      .then(function(){
+        if (done) return; done = true; clearTimeout(timer);
+        $('#doneText').textContent = 'נתקשר אליכם ב'+callText()+'.';
+        showPanel('#done');
+      })
+      .catch(function(){ if (done) return; done = true; clearTimeout(timer); showAlt(); });
+  });
+  $('#send').addEventListener('click', function(e){
+    if (!validate(3)) { e.preventDefault(); return; }
+    update();
+    setTimeout(showAlt, 300);
+  });
+  $('#copy').addEventListener('click', function(){
+    var b=this;
+    try{ navigator.clipboard.writeText($('#summary').textContent).then(function(){b.textContent='הועתק'},function(){b.textContent='לא הצלחנו להעתיק'}); }
+    catch(e){ b.textContent='לא הצלחנו להעתיק'; }
+  });
+})();
+</script>
+</body>
+</html>
