@@ -461,6 +461,7 @@
 
 <div class="mbar" id="mbar"><a class="btn btn-primary" href="#book">בדיקת תאריך</a></div>
 
+<script src="stat.js"></script>
 <script>
 (function(){
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -705,7 +706,7 @@
       eventDate: fmtDate($('#date').value), flexible: $('#flex').checked ? 'כן' : '',
       time: $('#time').value, place: $('#place').value.trim(),
       adults: $('#adults').value, kids: $('#kids').value || '0',
-      source: $('#source').value, ref: $('#source').value==='המלצה' ? $('#ref').value.trim() : '',
+      source: $('#source').value || ({'אתר אחר':1,'ישיר':1}[(window.fuocoStat||{}).source] ? '' : (window.fuocoStat||{}).source || ''), ref: $('#source').value==='המלצה' ? $('#ref').value.trim() : '',
       interest: val('pkg') || 'לא ידוע',
       callDay: x ? heLong.format(x)+' '+x.getDate()+'.'+(x.getMonth()+1)+'.'+x.getFullYear() : '',
       callWindow: val('slot'), notes: $('#notes').value.trim(),
@@ -731,6 +732,7 @@
     var timer = setTimeout(function(){ if(!done){ done = true; showAlt(); } }, 15000);
     fetch(ENDPOINT, { method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload()) })
       .then(function(){
+        if (window.fuocoStat) fuocoStat.send('form');
         if (done) return; done = true; clearTimeout(timer);
         $('#doneText').textContent = 'נתקשר אליכם ב'+callText()+'.';
         showPanel('#done');
