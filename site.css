@@ -494,3 +494,12 @@ footer .fl a{text-decoration:none}footer .fl a:hover{color:var(--ink)}
 .letter .me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.12),rgba(43,26,18,.34));pointer-events:none}
 .pfoc{padding-bottom:112px}.pfoc .ph img{width:100%;height:100%;object-fit:cover;filter:sepia(.3) saturate(.95) brightness(.88) contrast(1.05)}
 @media (max-width:620px){.letter .me{margin-bottom:32px}.pfoc{padding-bottom:72px}.pfoc .course .ph{aspect-ratio:4/5}}
+
+/* birthday page */
+.duo.sq .ph{aspect-ratio:1}
+.course .ph.tall{aspect-ratio:3/5;max-width:440px;width:100%;margin-inline:auto}
+.pfoc .dish p{text-wrap:balance}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:72px;max-width:920px;margin:0 auto;text-align:center}
+.pick h3{font:400 32px/1.2 var(--serif);margin-bottom:14px}
+.pick p{color:var(--muted);margin-bottom:20px;text-wrap:pretty}
+@media (max-width:620px){.pick{grid-template-columns:1fr;gap:56px}.pshot.fire .ph{aspect-ratio:1}.pfoc .course .ph.tall{aspect-ratio:3/5}}
