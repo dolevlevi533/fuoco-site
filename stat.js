@@ -20,7 +20,7 @@
   }
   var src = get(S,'fuoco-src'), first = !src;
   if (first) { src = find(utm) || find(ref) || (ref && !/fuoco\.co\.il$/.test(ref) ? 'אתר אחר' : 'ישיר'); set(S,'fuoco-src',src); }
-  var pg = /full-hosting/.test(location.pathname) ? 'full' : /pizza-station/.test(location.pathname) ? 'pizza' : /birthday/.test(location.pathname) ? 'birthday' : /taboon-price/.test(location.pathname) ? 'price' : /taboon-rental/.test(location.pathname) ? 'rental' : /taboon-at-home/.test(location.pathname) ? 'prep' : /event-food/.test(location.pathname) ? 'food' : 'home';
+  var pg = /full-hosting/.test(location.pathname) ? 'full' : /pizza-station/.test(location.pathname) ? 'pizza' : /birthday/.test(location.pathname) ? 'birthday' : /taboon-price/.test(location.pathname) ? 'price' : /taboon-rental/.test(location.pathname) ? 'rental' : /taboon-at-home/.test(location.pathname) ? 'prep' : /event-food/.test(location.pathname) ? 'food' : /guides/.test(location.pathname) ? 'guides' : 'home';
   function send(ev){
     if (off) return;
     try { fetch(URL_, {method:'POST', mode:'no-cors', keepalive:true, headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify({ev:ev, src:src, pg:pg})}).catch(function(){}); } catch(e){}
