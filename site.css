@@ -529,3 +529,6 @@ footer .fl a{text-decoration:none}footer .fl a:hover{color:var(--ink)}
 .chk input{width:18px;height:18px;accent-color:var(--terracotta);flex-shrink:0;margin:0}
 .chk input:checked+span{color:var(--muted);text-decoration:line-through}
 @media (max-width:620px){.cmp.two td:nth-child(1)::before{content:"אנחנו"}.cmp.two td:nth-child(2)::before{content:"אתם"}}
+.chk.steps{max-width:720px}
+.chk.steps li{padding:22px 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.chk.steps b{font:400 28px/1 var(--serif);color:var(--stone)}.chk.steps span{font:300 18px/1.6 var(--sans);color:var(--ink);text-wrap:balance}
