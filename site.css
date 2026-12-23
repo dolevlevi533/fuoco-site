@@ -503,3 +503,12 @@ footer .fl a{text-decoration:none}footer .fl a:hover{color:var(--ink)}
 .pick h3{font:400 32px/1.2 var(--serif);margin-bottom:14px}
 .pick p{color:var(--muted);margin-bottom:20px;text-wrap:pretty}
 @media (max-width:620px){.pick{grid-template-columns:1fr;gap:56px}.pshot.fire .ph{aspect-ratio:1}.pfoc .course .ph.tall{aspect-ratio:3/5}}
+
+/* guides */
+.factors{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;max-width:980px;margin:0 auto;text-align:center}
+.factors h3{font:400 28px/1.25 var(--serif);margin-bottom:12px}
+.factors p{font:300 17.5px/1.7 var(--sans);color:var(--muted);max-width:430px;margin:0 auto;text-wrap:pretty}
+.factors.q{gap:44px 72px}.factors.q h3{font-size:25px;margin-bottom:8px}
+@media (max-width:620px){.factors,.factors.q{grid-template-columns:1fr;gap:44px}}
+.pick .amount{font:400 34px/1.2 var(--serif);color:var(--stone);margin-bottom:12px}
+.faq .a a{color:var(--stone);text-underline-offset:4px}
