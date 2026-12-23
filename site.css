@@ -487,3 +487,10 @@ footer .fl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font:
 footer .fl a{text-decoration:none}footer .fl a:hover{color:var(--ink)}
 @media (max-width:980px){.course,.course:nth-of-type(even){grid-template-columns:1fr;gap:36px}.course:nth-of-type(even) .ph{order:0}.course .ph{aspect-ratio:4/3}.course + .course{margin-top:88px}}
 @media (max-width:620px){.phero{padding:128px 0 56px}.pshot .ph{aspect-ratio:4/5}.dishes{grid-template-columns:1fr;gap:36px}.duo{gap:10px}.duo.trio{grid-template-columns:1fr 1fr}.duo.trio .ph:first-child{grid-column:1/-1;aspect-ratio:5/4}.other{padding-bottom:88px}}
+
+/* ---- Dolev ---- */
+.letter .me{margin:0 0 44px;border-radius:3px;overflow:hidden;aspect-ratio:3/2;position:relative}
+.letter .me img{width:100%;height:100%;object-fit:cover;filter:sepia(.3) saturate(.95) brightness(.86) contrast(1.05)}
+.letter .me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.12),rgba(43,26,18,.34));pointer-events:none}
+.pfoc{padding-bottom:112px}.pfoc .ph img{width:100%;height:100%;object-fit:cover;filter:sepia(.3) saturate(.95) brightness(.88) contrast(1.05)}
+@media (max-width:620px){.letter .me{margin-bottom:32px}.pfoc{padding-bottom:72px}.pfoc .course .ph{aspect-ratio:4/5}}
